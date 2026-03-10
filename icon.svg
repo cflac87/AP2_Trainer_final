@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#0a0e1a"/>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <!-- Monitor icon -->
+  <rect x="96" y="130" width="320" height="210" rx="20" fill="none" stroke="url(#g)" stroke-width="22"/>
+  <rect x="176" y="340" width="160" height="22" rx="8" fill="url(#g)"/>
+  <rect x="216" y="362" width="80" height="20" rx="8" fill="url(#g)"/>
+  <!-- AP2 text -->
+  <text x="256" y="275" font-family="Arial Black, sans-serif" font-size="88" font-weight="900" fill="url(#g)" text-anchor="middle">AP2</text>
+</svg>
